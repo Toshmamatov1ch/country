@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Country</title>
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="container navbar">
+          <h1>Where in the world?</h1>
+          <button id="dark-btn" class="nav-btn">
+            <i class="fa-regular fa-moon"></i>Dark Mode
+          </button>
+          <button id="light-btn" class="nav-btn">
+            <i class="fa-regular fa-sun"></i> Light Mode
+          </button>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="container herowrap">
+          <div class="controls">
+            <div class="search-container">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                type="text"
+                placeholder="Search for a country..."
+                id="search-input"
+              />
+            </div>
+
+            <div class="filter-container">
+              <select id="region-filter">
+                <option value="" disabled selected>Filter by Region</option>
+                <option value="africa">Africa</option>
+                <option value="america">America</option>
+                <option value="asia">Asia</option>
+                <option value="europe">Europe</option>
+                <option value="oceania">Oceania</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+    <main>
+      <section class="sect1">
+        <div class="container countires-list"></div>
+      </section>
+    </main>
+    <footer></footer>
+    <script src="./js/mode.js"></script>
+    <script type="module" src="./js/country.js"></script>
+  </body>
+</html>

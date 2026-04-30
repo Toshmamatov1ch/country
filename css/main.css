@@ -1,0 +1,232 @@
+/* nunito-sans-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/nunito-sans-v19-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* nunito-sans-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/nunito-sans-v19-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* nunito-sans-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/nunito-sans-v19-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* nunito-sans-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/nunito-sans-v19-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* nunito-sans-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../fonts/nunito-sans-v19-latin-800.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* nunito-sans-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 900;
+  src: url("../fonts/nunito-sans-v19-latin-900.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  border: none;
+}
+
+input {
+  outline: none;
+}
+
+/* Asosiy ranglar */
+
+.dark-mode {
+  --bg-color: rgba(43, 56, 68, 1);
+  --text-color: #ffffff;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.container {
+  width: 100%;
+  max-width: 1310px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+nav {
+  border-bottom: 1px solid var(--bg-color);
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 24px 10px;
+}
+
+#light-btn {
+  display: none;
+}
+
+.dark-mode #dark-btn {
+  display: none;
+}
+.dark-mode #light-btn {
+  display: inline-block;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+  background: none;
+}
+
+/* >=============================================================== */
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 5%;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.search-container {
+  background-color: var(--bg-color);
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+  box-shadow: 0px 2px 9px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 480px;
+}
+
+.search-container i {
+  color: var(--text-color);
+  margin-right: 20px;
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-color);
+  width: 100%;
+  font-size: 14px;
+}
+
+.filter-container select {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  box-shadow: 0px 2px 9px rgba(0, 0, 0, 0.05);
+  outline: none;
+  cursor: pointer;
+  width: 200px;
+}
+
+.sect1 {
+  padding: 20px 0;
+}
+
+.countires-list {
+  /* display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  column-gap: 75px;
+  row-gap: 76px; */
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 70px;
+}
+
+.country {
+  width: 264px;
+  background-color: var(--bg-color);
+  border-radius: 5px;
+  box-shadow: 2px 2px 13px 2px rgba(0, 0, 0, 0.48);
+}
+
+.country-intro {
+  padding: 46px 24px;
+
+  h3 {
+    color: var(--text-color);
+    font-weight: 800;
+    font-size: 18px;
+    line-height: 26px;
+    margin: bottom 16px;
+  }
+
+  p {
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 16px;
+    margin-bottom: 8px;
+  }
+
+  span {
+    color: var(--text-color);
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 16px;
+  }
+}
+
+/* >========================================= */
